@@ -1,0 +1,5 @@
+{
+  "name": "餐廳美食分析器",
+  "description": "一個使用 Gemini 和 Google 搜尋來分析台灣餐廳的應用程式。輸入餐廳名稱，即可找出網路評論中最推薦的前 3 道菜和最不推薦的 1 道菜。",
+  "requestFramePermissions": []
+}
